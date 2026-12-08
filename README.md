@@ -59,10 +59,29 @@ Everything stays on your local network. There is no cloud service, no account an
 ## Quick start (Windows)
 
 ### Option A: installer (easiest, nothing else needed)
-1. Get `MagicTracker-Setup-<version>.exe` (see [Build the installer](#build-the-installer-windows) to make it yourself).
-2. Double-click it. If Windows shows a blue "protected your PC" screen, click **More info → Run anyway** (the installer is not code-signed).
-3. Press **Next → Install → Finish**. Allow the firewall prompt.
-4. Open **MagicTracker** from the Desktop or Start menu.
+
+**1. Download.** Go to the [Releases page](../../releases/latest) and download **`MagicTracker-Setup-1.1.0.exe`** (under **Assets**).
+
+**2. Install.** Double-click the file. If Windows shows a blue "Windows protected your PC" screen, click **More info → Run anyway**. The installer is not code-signed yet, so Windows does not recognise the publisher. Then press **Next → Install → Finish**. Tick **Start MagicTracker when Windows starts** if you want it ready every time you sign in, and click **Allow** on the firewall prompt (needed so your phone can reach the laptop on your local network).
+
+**3. Open MagicTracker.** Start it from the Desktop shortcut or the Start menu. A window with a QR code appears, and an icon shows in the system tray near the clock.
+
+<p align="center"><img src="docs/images/laptop-window.png" width="420" alt="MagicTracker window on the laptop showing the pairing QR code"></p>
+
+**4. Connect your phone.** Put the phone on the same Wi-Fi as the laptop, or on the laptop's hotspot or USB tethering. Scan the QR code with the Camera app and tap the link. Then use **Add to Home Screen** so it opens full-screen like an app.
+
+<p align="center"><img src="docs/images/pair.png" width="260" alt="Pairing screen on the phone"></p>
+
+**5. Approve the phone.** The laptop asks you to allow the new phone. Click **Yes**, and the trackpad opens on the phone.
+
+<p align="center"><img src="docs/images/trackpad.png" width="260" alt="Trackpad on the phone"></p>
+
+For the full walkthrough with every screen, see [Connect your phone](#connect-your-phone-step-by-step).
+
+**Using the app after installing**
+- Closing the window keeps MagicTracker running in the system tray (near the clock). Right-click the tray icon to show the window or quit.
+- Your phone must be on the same Wi-Fi as the laptop, or on the laptop's hotspot or USB tethering.
+- To uninstall: Windows **Settings → Apps → Installed apps → MagicTracker → Uninstall**. This also removes the firewall rule.
 
 ### Option B: run from source
 1. Install [Python 3.10+](https://www.python.org/downloads/) (tick "Add to PATH").
@@ -156,8 +175,6 @@ Tap the gear icon for pointer speed and acceleration, scrolling, gestures, displ
 ### The laptop window
 
 The MagicTracker window shows the QR code, which phones are connected, a log, and buttons such as **Fix phone connection**. Closing the window quits the app and disconnects every phone.
-
-<img src="docs/images/laptop-window.png" width="520" alt="MagicTracker laptop window">
 
 More detail: [docs/SETUP.md](docs/SETUP.md#5-everyday-use).
 
