@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Node
+node_modules/
+mobile/dist/
+
+# Build output
+build/
+dist/
+*.spec
+*.exe
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local settings and logs (these can contain pairing secrets)
+config.json
+*.log
